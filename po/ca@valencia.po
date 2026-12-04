@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: gnome-keyring\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gcr/issues/\n"
 "POT-Creation-Date: 2026-09-01 14:04+0000\n"
-"PO-Revision-Date: 2026-12-01 12:03+0000\n"
+"PO-Revision-Date: 2026-12-03 18:33+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
 "Language: ca@valencia\n"
@@ -757,7 +757,7 @@ msgstr "Una aplicació vol accedir a la clau privada «%s», però està bloquej
 
 #: gcr/gcr-ssh-agent-interaction.c:161
 msgid "Automatically unlock this key whenever I’m logged in"
-msgstr "Desbloqueja automàticament aquesta clau quan estiga en la sessió"
+msgstr "Desbloqueja automàticament esta clau quan estiga en la sessió"
 
 #: gcr/gcr-ssh-agent-interaction.c:163
 msgid "Unlock"
